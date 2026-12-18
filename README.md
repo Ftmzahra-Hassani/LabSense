@@ -16,28 +16,27 @@ Key Features
 - Data Visualization: Generate scientific plots using Matplotlib.
 - Automated Testing: Validate application functionality using Pytest.
 
-Visual Results
+## Visual Results
 
 LabSense generates scientific visualizations to help interpret signal behavior and frequency components.
 
-1. Original Signal
+### 1. Original Signal
 
 Displays the signal amplitude over time.
 
-"Original Signal" (outputs/figures/original_signal.png)
+![Original Signal](outputs/figures/original_signal.png)
 
-2. Frequency Spectrum
+### 2. Frequency Spectrum
 
 Displays the frequency components identified through Fast Fourier Transform (FFT), highlighting the dominant frequency.
 
-"Frequency Spectrum" (outputs/figures/frequency_spectrum.png)
+![Frequency Spectrum](outputs/figures/frequency_spectrum.png)
 
-3. Original vs. Filtered Signal
+### 3. Original vs. Filtered Signal
 
 Compares the original signal with its filtered version using a Butterworth low-pass filter.
 
-"Filtered Signal Comparison" (outputs/figures/filtered_comparison.png)
-
+![Filtered Signal Comparison](outputs/figures/filtered_comparison.png)
 
 Technologies Used
 
