@@ -38,6 +38,20 @@ Compares the original signal with its filtered version using a Butterworth low-p
 
 "Filtered Signal Comparison" (outputs/figures/filtered_comparison.png)
 
+Visual Results
+
+1. Original Signal
+
+"Original Signal" (outputs/figures/original_signal.png)
+
+2. Frequency Spectrum
+
+"Frequency Spectrum" (outputs/figures/frequency_spectrum.png)
+
+3. Filtered Signal Comparison
+
+"Filtered Signal Comparison" (outputs/figures/filtered_comparison.png)
+
 Technologies Used
 
 - Python
